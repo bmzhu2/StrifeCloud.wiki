@@ -32,13 +32,13 @@
     },
     comments: {
       77: {
-        songId: 45
-        userId: 5
+        songId: 45,
+        userId: 5,
         body: "This is amazing!"
-      }
+      },
       79: {
-        songId: 44
-        userId: 5
+        songId: 44,
+        userId: 5,
         body: "I'm definitely going to play this song at the bar tonight. It's so smooth and mellow."
       }
     }
