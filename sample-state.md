@@ -4,12 +4,12 @@
     users: {
       5: {
         id: 5,
-        username: "Tifa Lockhart",
+        username: "tifa_lockhart",
         authoredCommentIds: [1]
       },
       12: {
         id: 12,
-        username: "Celes Chere",
+        username: "celes",
         authoredCommentIds: [1]
       }
     },
@@ -44,10 +44,13 @@
     }
   },
   ui: {
-  
+    loading: true/false
   },
   errors: {
     login: ["This email is already in use"]
   },
-  session: { currentUserId: 12 }
+  session: { 
+    currentUserId: 12,
+    currentSongId: 44
+  }
 }
