@@ -4,13 +4,11 @@
     users: {
       5: {
         id: 5,
-        username: "tifa_lockhart",
-        authoredCommentIds: [1]
+        username: "tifa_lockhart"
       },
       12: {
         id: 12,
-        username: "celes",
-        authoredCommentIds: [1]
+        username: "celes"
       }
     },
     songs: {
