@@ -20,7 +20,6 @@
 | column name | data type | details                               |
 |-------------|-----------|---------------------------------------|
 | `id`          | integer   | not null, primary key                 |
-| `link`        | string    | not null                              |
 | `title`       | string    | not null, indexed, default 'Untitled' |
 | `uploader_id` | integer   | not null, indexed, foreign key        |
 | `created_at`  | datetime  | not null                              |
