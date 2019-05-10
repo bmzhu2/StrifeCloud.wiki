@@ -15,10 +15,6 @@ The following routes, defined in `App`, will render components between `NavBar` 
   * `Splash`
     * `HeroImage`
     * `TrendingList`
-* `/login`
-  * `SessionForm`
-* `/signup`
-  * `SessionForm`
 * `/users/:id`
   * `ProfileComponent`
   * `SongIndex`
@@ -27,11 +23,5 @@ The following routes, defined in `App`, will render components between `NavBar` 
   * `SongProfileComponent`
   * `CommentIndex`
     * `CommentIndexItem`
-* `/songs/new`
-  * `SongForm`
-* `/songs/edit`
-  * `SongForm`
-* `/songs/:song_id/comments/new`
-  * `CommentForm`
-* `/songs/:song_id/comments/edit`
-  * `CommentForm`
+* `/songs/upload`
+  * `UploadForm`
